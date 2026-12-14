@@ -1,0 +1,13 @@
+- insert:
+    - id: session-memory
+      name: 'dsh-conversation-memory'
+      config:
+        maxRecalls: 1
+        similarityThreshold: 0.25
+        maxScanSessions: 30
+        transcriptMaxChars: 12000
+        summaryMaxChars: 900
+        summaryMaxTokens: 1200
+        summaryTimeoutMs: 30000
+        historyMaxChars: 40000
+        historyMaxMessages: 200

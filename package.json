@@ -1,0 +1,58 @@
+{
+  "name": "dsh-conversation-memory",
+  "version": "0.2.3",
+  "description": "Recalls similar earlier conversations in the same workspace, injects a cached summary, and shows the old conversation above the first message for review.",
+  "license": "MIT",
+  "author": "lbxxdgg",
+  "homepage": "https://github.com/lbxxdgg/dsh-conversation-memory#readme",
+  "bugs": {
+    "url": "https://github.com/lbxxdgg/dsh-conversation-memory/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lbxxdgg/dsh-conversation-memory.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1",
+    "node": ">=22.19"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "memory",
+    "recall",
+    "summary"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-chat"]
+    }
+  }
+}
